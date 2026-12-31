@@ -48,7 +48,7 @@
 
         <project.build.outputTimestamp>2026-10-27T21:20:23Z</project.build.outputTimestamp>
 
-        <freemarker.version>2.3.34</freemarker.version>
+        <freemarker.version>2.3.35</freemarker.version>
         <junit-jupiter.version>5.14.3</junit-jupiter.version>
         <assertj-core.version>3.27.7</assertj-core.version>
         <maven-surefire-plugin.version>3.5.5</maven-surefire-plugin.version>
